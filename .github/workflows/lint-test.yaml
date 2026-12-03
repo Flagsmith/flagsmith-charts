@@ -15,7 +15,7 @@ jobs:
           fetch-depth: 0
 
       - name: Envsubst
-        uses: danielr1996/envsubst-action@2e31f00366f390d8155c6a72a12ef93747d690d3 # 1.0.0
+        uses: danielr1996/envsubst-action@704434f349d6cf73fe52e977d59375ba2fb97232 # 1.1.0
         env:
           SLACK_TOKEN: ${{ secrets.SLACK_TOKEN }}
         with:
