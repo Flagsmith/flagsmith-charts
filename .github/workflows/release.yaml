@@ -5,9 +5,14 @@ on:
     tags:
       - flagsmith-*.*.*
 
+permissions:
+  contents: read
+
 jobs:
   release:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write # Upload the chart to the GitHub Release and push the index to gh-pages
 
     steps:
       - name: Checkout
