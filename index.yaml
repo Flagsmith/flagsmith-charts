@@ -2,6 +2,27 @@ apiVersion: v1
 entries:
   flagsmith:
   - apiVersion: v2
+    appVersion: 2.297.1
+    created: "2026-12-15T13:57:42.132439713Z"
+    dependencies:
+    - alias: devPostgresql
+      condition: postgresql.enabled,devPostgresql.enabled
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 12.5.8
+    - condition: graphite.enabled
+      name: graphite
+      repository: file://../graphite
+      version: 2.0.0
+    description: Flagsmith
+    digest: 991fb3cbc11416219b092594121151eabfbcb1e3c57f7f8914b1181a01c56c67
+    icon: https://docs.flagsmith.com/img/square-icon.png
+    name: flagsmith
+    type: application
+    urls:
+    - https://github.com/Flagsmith/flagsmith-charts/releases/download/flagsmith-0.86.0/flagsmith-0.86.0.tgz
+    version: 0.86.0
+  - apiVersion: v2
     appVersion: 2.286.0
     created: "2026-10-16T11:19:58.274974664Z"
     dependencies:
@@ -3267,4 +3288,4 @@ entries:
     urls:
     - https://github.com/Flagsmith/flagsmith-charts/releases/download/flagsmith-0.1.0/flagsmith-0.1.0.tgz
     version: 0.1.0
-generated: "2026-10-16T11:19:58.265733348Z"
+generated: "2026-12-15T13:57:42.123559048Z"
