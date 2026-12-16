@@ -928,7 +928,7 @@ _destructiveTests:
   e2e:
     enabled: true
     image:
-      repository: flagsmith/flagsmith-e2e-tests
+      repository: ghcr.io/flagsmith/flagsmith-e2e
       tag: null # @schema type:[string, null]
       imagePullPolicy: IfNotPresent
     resources:
