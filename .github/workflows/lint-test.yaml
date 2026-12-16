@@ -56,8 +56,6 @@ jobs:
       - name: Create kind cluster
         uses: helm/kind-action@ea822c7bf1874f08e5a491df991c228edffc3376 # v1.15.2
         if: steps.list-changed.outputs.changed == 'true'
-        with:
-          node_image: kindest/node:v1.31.4
 
       - name: Install Gateway API CRDs
         if: steps.list-changed.outputs.changed == 'true'
