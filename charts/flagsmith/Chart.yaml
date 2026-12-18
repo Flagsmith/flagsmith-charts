@@ -3,7 +3,7 @@ name: flagsmith
 description: Flagsmith
 type: application
 version: 0.86.0
-appVersion: 2.297.1
+appVersion: 2.299.2
 dependencies:
   - name: postgresql
     repository: https://charts.bitnami.com/bitnami
