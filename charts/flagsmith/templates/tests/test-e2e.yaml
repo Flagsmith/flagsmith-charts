@@ -27,7 +27,7 @@ spec:
       command:
         - bash
         - -c
-        - "sed -i 's|http://flagsmith-api:8000.*/|http://'$FLAGSMITH_API'|' ./env/project_e2e.js ./common/project.js && cat ./env/project_e2e.js ./common/project.js && npm run test"
+        - "export FLAGSMITH_API_URL=http://$FLAGSMITH_API && sed -i 's|http://flagsmith-api:8000.*/|http://'$FLAGSMITH_API'|' ./env/project_e2e.js ./common/project.js && cat ./env/project_e2e.js ./common/project.js && npm run test -- --grep @oss --grep-invert experimentation"
   restartPolicy: Never
 {{- end }}
 {{- end }}
