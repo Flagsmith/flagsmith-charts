@@ -14,5 +14,4 @@ api:
     enabled: true
   extraEnv:
     EMAIL_BACKEND: 'django.core.mail.backends.console.EmailBackend'
-    EXPERIMENTATION_ENABLED: 'true'
     FE_E2E_TEST_USER_EMAIL: nightwatch@solidstategroup.com
