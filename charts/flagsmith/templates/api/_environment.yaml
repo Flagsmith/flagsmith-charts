@@ -85,6 +85,8 @@
 {{- if and .Values._destructiveTests.enabled .Values._destructiveTests.testToken }}
 - name: E2E_TEST_AUTH_TOKEN
   value: {{ .Values._destructiveTests.testToken | quote }}
+- name: ENABLE_FE_E2E
+  value: 'true'
 {{- end }}
 {{- if .Values.api.logging.format }}
 - name: LOG_FORMAT
