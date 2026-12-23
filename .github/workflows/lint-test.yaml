@@ -49,7 +49,9 @@ jobs:
         run: |
           helm repo add bitnami https://charts.bitnami.com/bitnami
           helm dependency build charts/flagsmith
-          helm plugin install https://github.com/helm-unittest/helm-unittest.git --version v1.0.3
+          # Key pinned to the v1.3.0 commit so that it cannot change upstream
+          curl -fsSL https://raw.githubusercontent.com/helm-unittest/helm-unittest/54dc6c670c07d347ac9bdfa5043be5697285de09/public-key.asc -o "$RUNNER_TEMP/helm-unittest.asc"
+          helm plugin install https://github.com/helm-unittest/helm-unittest/releases/download/v1.3.0/unittest-1.3.0.tgz --keyring "$RUNNER_TEMP/helm-unittest.asc"
           helm unittest -f 'unittests/**/*_test.yaml' charts/flagsmith
           sh charts/flagsmith/unittests/experimentation/init-scripts_test.sh
 
