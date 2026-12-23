@@ -5,7 +5,7 @@ frontend:
   image:
     repository: flagsmith/flagsmith-frontend
   extraEnv:
-    SLACK_TOKEN: '${SLACK_TOKEN}'
+    SLACK_TOKEN: "${SLACK_TOKEN}"
 
 api:
   image:
@@ -13,5 +13,5 @@ api:
   analytics:
     enabled: true
   extraEnv:
-    EMAIL_BACKEND: 'django.core.mail.backends.console.EmailBackend'
+    EMAIL_BACKEND: "django.core.mail.backends.console.EmailBackend"
     FE_E2E_TEST_USER_EMAIL: nightwatch@solidstategroup.com
