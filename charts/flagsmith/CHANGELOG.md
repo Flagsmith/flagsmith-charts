@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.86.1](https://github.com/Flagsmith/flagsmith-charts/compare/flagsmith-0.86.0...flagsmith-0.86.1) (2026-12-23)
+
+
+### Bug Fixes
+
+* Fix duplicated annotations in YAML ([#642](https://github.com/Flagsmith/flagsmith-charts/issues/642)) ([71af08b](https://github.com/Flagsmith/flagsmith-charts/commit/71af08b6233d6cf75fa3ce9a79e2427fd501f2fe))
+* Use GHCR image for e2e tests ([#666](https://github.com/Flagsmith/flagsmith-charts/issues/666)) ([de5bb36](https://github.com/Flagsmith/flagsmith-charts/commit/de5bb368fb314dafe0a38672fd726f4a43b953f8))
+
+
+### Tests
+
+* Export Flagsmith API URL for `envsubst-action` ([#673](https://github.com/Flagsmith/flagsmith-charts/issues/673)) ([a50a793](https://github.com/Flagsmith/flagsmith-charts/commit/a50a793e888f61acc06be38be63c960bf0d50c70))
+
 ## [0.86.0](https://github.com/Flagsmith/flagsmith-charts/compare/flagsmith-0.85.0...flagsmith-0.86.0) (2026-12-15)
 
 
