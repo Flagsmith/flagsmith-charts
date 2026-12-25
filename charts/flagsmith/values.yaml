@@ -37,7 +37,7 @@ prometheus:
 api:
   image:
     repository: docker.flagsmith.com/flagsmith/flagsmith-api
-    tag: "" # defaults to .Chart.AppVersion
+    tag: "@sha256:66df2879d45684e0a3337b243c8bbe9c9b86365751108291ed1be99b4dbfc3d9" # defaults to .Chart.AppVersion
     imagePullPolicy: ""
     imagePullSecrets: []
   # Note that if setting this to false, need to set
@@ -179,7 +179,7 @@ frontend:
   enabled: true
   image:
     repository: docker.flagsmith.com/flagsmith/flagsmith-frontend
-    tag: "" # defaults to .Chart.AppVersion
+    tag: "@sha256:19c0ece72102925de251678d43d89a306a0078f426ad4b29c092117a21824231" # defaults to .Chart.AppVersion
     imagePullPolicy: ""
     imagePullSecrets: []
   replicacount: 1
@@ -347,7 +347,7 @@ pgbouncer:
   enabled: false
   image:
     repository: bitnamilegacy/pgbouncer
-    tag: 1.24.1
+    tag: 1.24.1@sha256:3b03f1169a35f1d492a786f588660170c59a8e71e8e69b4c97c66278c0e08431
     imagePullPolicy: ""
     imagePullSecrets: []
   replicaCount: 1
@@ -425,7 +425,7 @@ sse:
   enabled: false
   image:
     repository: flagsmith/sse
-    tag: v4.0.9
+    tag: v4.0.9@sha256:d7a40590668c58c691ce07b508a4b78bd97256bf30f04d9ca280bd235d88accf
     imagePullPolicy: ""
     imagePullSecrets: []
   # See all supported environment variables here:
@@ -709,7 +709,7 @@ experimentation:
       key: null # @schema type:[string, null]
     image:
       repository: flagsmith/events-ingestion-api
-      tag: "0.6"
+      tag: "0.6@sha256:7c422c76d6272a1b41e9c12415c133e367ccfd7ba7b9f13eea620be8dcf1fcf1"
       imagePullPolicy: ""
       imagePullSecrets: []
     resources:
@@ -767,7 +767,7 @@ experimentation:
       key: null # @schema type:[string, null]
     image:
       repository: flagsmith/warehouse-delivery
-      tag: "0.6.0"
+      tag: "0.6.0@sha256:7424e785659ed8d69da75a1998a99ddc7ddb66105befeebf6af454bb22fdd742"
       imagePullPolicy: ""
       imagePullSecrets: []
     resources:
@@ -880,7 +880,7 @@ jobs:
     annotations: {}
     ttlSecondsAfterFinished: 3600
     backoffLimit: 3
-    kafkaImage: apache/kafka:4.4.0
+    kafkaImage: apache/kafka:4.4.0@sha256:833b867a9585a141da455dc2b57431c65cbccb27f11c91f694444cca9f777e0f
     imagePullSecrets: []
     resources: {}
     podSecurityContext: {}
