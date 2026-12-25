@@ -2,7 +2,7 @@
 
 image:
   repository: graphiteapp/graphite-statsd
-  tag: 1.1.8-6
+  tag: 1.1.8-6@sha256:6a9357d7f971713bf1887cbc534257f4e0990b594e9512886a7001f58c622713
   pullPolicy: IfNotPresent
 
 service:
