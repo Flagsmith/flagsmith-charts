@@ -767,7 +767,7 @@ experimentation:
       key: null # @schema type:[string, null]
     image:
       repository: flagsmith/warehouse-delivery
-      tag: "0.6.0"
+      tag: "0.6.2@sha256:891f84a715c179fd29ad18a86dd82e9dab7c8b179115a57211ff03fef9acf679"
       imagePullPolicy: ""
       imagePullSecrets: []
     resources:
