@@ -11,4 +11,4 @@ jobs:
   add-reviews:
     runs-on: ubuntu-latest
     steps:
-      - uses: kentaro-m/auto-assign-action@0a2c53d3721e4c5cfcce6afd4014aecc337979f6 # v2.0.2
+      - uses: kentaro-m/auto-assign-action@eef500d62116b923aa923a578719182044a71bd2 # v2.0.4
