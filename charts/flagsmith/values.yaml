@@ -425,7 +425,7 @@ sse:
   enabled: false
   image:
     repository: flagsmith/sse
-    tag: v4.0.9
+    tag: v4.0.11@sha256:8f00a38515464c02e6e4c694cdbf460307948b551792cf7a2e6f1252c3789b7e
     imagePullPolicy: ""
     imagePullSecrets: []
   # See all supported environment variables here:
